@@ -1,4 +1,4 @@
-# Spicetify-Among-Us-gif-following-Progress-Bar
+# Spicetify-Among-Us-gif-following-Progress-Bar (better)
 Simple add-on on Spotify (Using spicetify) of an Among Us Gif following the Progress Bar. it is a snippet non-findable on the official store. Every step for applying this snippet will be described in the README. the  README is in English and in Italiano.
 
 ----English
@@ -18,3 +18,5 @@ Simple add-on on Spotify (Using spicetify) of an Among Us Gif following the Prog
 3. Accedi alla sezione "Snippets"
 4. Clicca sul pulsante "+ Add CSS"
 5. Copia e incolla il codice (code) in "Custom CSS" e assegna il nome che preferisci (non interferirà sul risultato finale)
+
+
