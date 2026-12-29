@@ -1,4 +1,3 @@
-
 [data-testid="playback-progressbar"] .progress-bar {
   position: relative;
   overflow: visible !important;
