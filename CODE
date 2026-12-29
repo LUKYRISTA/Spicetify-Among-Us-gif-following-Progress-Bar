@@ -1,0 +1,20 @@
+
+[data-testid="playback-progressbar"] .progress-bar {
+  position: relative;
+  overflow: visible !important;
+}
+
+[data-testid="playback-progressbar"] .progress-bar::after {
+  content: '';
+  width: 32px;
+  height: 32px;
+  position: absolute;
+  bottom: 100%;
+  left: var(--progress-bar-transform);
+  transform: translateX(-50%);
+  image-rendering: pixelated;
+  pointer-events: none;
+  z-index: 999;
+  background-size: 32px 32px;
+  background-image: url('https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHI5czk0Z2hvd2Eyd28xbnoxanFubXNvNnA3eHV0Z3R1Zm1sYjJ3ZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/l3pvo4H9dg4BX4gueg/giphy.gif');
+}
